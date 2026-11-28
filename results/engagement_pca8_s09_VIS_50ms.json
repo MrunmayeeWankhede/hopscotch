@@ -1,0 +1,90 @@
+{
+  "dataset": "s09_VIS_50ms",
+  "model": "pca",
+  "param": 8,
+  "states": "STAND-IN: k-means (K=4) on pca latents - not an HMM",
+  "results": {
+    "all trials": {
+      "n_engaged": 419,
+      "n_disengaged": 28,
+      "states": [
+        {
+          "state": 0,
+          "engaged_mean": 0.3410501193317422,
+          "disengaged_mean": 0.39499999999999996,
+          "p": 0.08893829958858904,
+          "p_bonf": 0.35575319835435615
+        },
+        {
+          "state": 1,
+          "engaged_mean": 0.1994272076372315,
+          "disengaged_mean": 0.2235714285714286,
+          "p": 0.20836707671647403,
+          "p_bonf": 0.8334683068658961
+        },
+        {
+          "state": 2,
+          "engaged_mean": 0.206109785202864,
+          "disengaged_mean": 0.115,
+          "p": 0.0005599151587141969,
+          "p_bonf": 0.0022396606348567875
+        },
+        {
+          "state": 3,
+          "engaged_mean": 0.2534128878281623,
+          "disengaged_mean": 0.2664285714285714,
+          "p": 0.24882073936730464,
+          "p_bonf": 0.9952829574692186
+        }
+      ],
+      "decoding": {
+        "acc": 0.6666551921973609,
+        "p": 0.004975124378109453,
+        "perm_mean": 0.49641273666092944,
+        "n": 447,
+        "n_pos": 28
+      }
+    },
+    "NoGo trials only": {
+      "n_engaged": 135,
+      "n_disengaged": 20,
+      "states": [
+        {
+          "state": 0,
+          "engaged_mean": 0.4062222222222222,
+          "disengaged_mean": 0.44699999999999995,
+          "p": 0.3016874820214409,
+          "p_bonf": 1.0
+        },
+        {
+          "state": 1,
+          "engaged_mean": 0.2423703703703704,
+          "disengaged_mean": 0.22900000000000004,
+          "p": 0.5507195236790268,
+          "p_bonf": 1.0
+        },
+        {
+          "state": 2,
+          "engaged_mean": 0.061037037037037035,
+          "disengaged_mean": 0.049,
+          "p": 0.5212890543602176,
+          "p_bonf": 1.0
+        },
+        {
+          "state": 3,
+          "engaged_mean": 0.2903703703703704,
+          "disengaged_mean": 0.275,
+          "p": 0.4981928785487789,
+          "p_bonf": 1.0
+        }
+      ],
+      "decoding": {
+        "acc": 0.49907407407407406,
+        "p": 0.47761194029850745,
+        "perm_mean": 0.49689351851851854,
+        "n": 155,
+        "n_pos": 20
+      }
+    }
+  }
+}
