@@ -1,4 +1,4 @@
-"""Co-smoothing metric (held-out neuron prediction), shared by PCA, HMM and LDS.
+"""Co-smoothing metric (held-out neuron prediction), used for every model (PCA, HMM, RR-VAR).
 
 Protocol (same for every model):
   1. model.fit(counts[train_trials])                  - model sees ALL neurons, train trials only
@@ -102,7 +102,7 @@ def evaluate(model, ds, alpha=1e-3, **kw):
 
 
 def cv_select(make_model, param_values, ds, n_folds=5, alpha=1e-3, seed=0, verbose=True):
-    """Pick a hyperparameter (K for the HMM, d for the LDS/PCA) by k-fold CV over TRAIN trials.
+    """Pick a hyperparameter (K for the HMM, d for PCA, rank for RR-VAR) by k-fold CV over TRAIN trials.
     make_model(p) must return a fresh, unfitted model. Returns (best_p, {p: [fold scores]}),
     where best_p is the simplest value within one standard error of the best CV score."""
     train = ds["train_trials"]

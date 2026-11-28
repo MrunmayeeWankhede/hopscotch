@@ -1,10 +1,12 @@
-"""Baseline models. Every model (including B's HMM and C's LDS) follows the same interface:
+"""Baseline models (PCA, PSTH reference).
+
+Every model in the project, including the HMM and RR-VAR, follows the same interface:
 
     model.fit(train_counts)            train_counts: int array, trials x bins x neurons
     Z = model.infer(counts, neuron_mask)
         counts: trials x bins x ALL neurons; neuron_mask: bool over neurons (True = usable).
         Must use ONLY counts[..., neuron_mask]. Returns trials x bins x latent_dim.
-        (HMM: posterior state probabilities, latent_dim = K. LDS: smoothed means, latent_dim = d.)
+        (HMM: posterior state probabilities, latent_dim = K. RR-VAR: rank-r latents, latent_dim = r.)
 """
 import numpy as np
 

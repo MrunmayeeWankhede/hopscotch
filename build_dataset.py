@@ -1,6 +1,6 @@
-"""Step 3: build the shared dataset file for one session and one region.
+"""Build the dataset file for one session and one region.
 
-    python build_dataset.py --session 11 --region VIS --bin-ms 50
+    python build_dataset.py --session 9 --region VIS --bin-ms 50 --wheel-thresh 10
 
 Writes data/processed/s<session>_<region>_<bin>ms.npz (+ a behavior CSV for eyeballing).
 Trials are aligned to stimulus onset (the raw trials already start 0.5 s before it), and
@@ -27,7 +27,7 @@ ap.add_argument("--max-neurons", type=int, default=0,
 ap.add_argument("--test-frac", type=float, default=0.2)
 ap.add_argument("--heldout-frac", type=float, default=0.25)
 ap.add_argument("--engage-window", type=int, default=11, help="trials, for the rolling miss rate")
-ap.add_argument("--wheel-thresh", type=float, default=2.0,
+ap.add_argument("--wheel-thresh", type=float, default=10.0,
                 help="|net wheel displacement| since stim onset that counts as movement onset "
                      "(choose with check_wheel.py)")
 ap.add_argument("--seed", type=int, default=0)

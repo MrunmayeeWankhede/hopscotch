@@ -1,11 +1,11 @@
-"""RQ3b: does HMM state occupancy differ between engaged and disengaged trials?
+"""RQ3: does HMM state occupancy differ between engaged and disengaged trials?
 
     python run_engagement.py data/processed/s09_VIS_50ms.npz --model hmm --param 6
     python run_engagement.py data/processed/s09_VIS_50ms.npz --model pca --param 8 --stand-in-K 4
 
 For the HMM, occupancy = average posterior state probability over each trial's bins.
-For a model without discrete states (to test the pipeline before the HMM arrives), states are a
-STAND-IN: k-means with --stand-in-K clusters on the latents (fit on train trials).
+For a model without discrete states (PCA, RR-VAR), states are a STAND-IN: k-means with
+--stand-in-K clusters on the latents (fit on train trials). Use this only as a pipeline check.
 Tested on (a) all trials and (b) NoGo trials only, because disengaged trials are mostly NoGo
 (no movement): (b) checks that a difference isn't just "moving vs not moving".
 Disengaged trials come in runs, so trials aren't independent: treat p-values as exploratory.

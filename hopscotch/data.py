@@ -1,4 +1,4 @@
-"""The shared dataset file. Everyone on the team reads data through load_dataset().
+"""Dataset file format. All scripts and models read data through load_dataset().
 
 A dataset file (.npz) holds:
     counts        int array, trials x time bins x neurons

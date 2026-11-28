@@ -1,4 +1,4 @@
-"""Step 2: rank the 39 sessions by how many usable neurons (>= min rate) they have in each region.
+"""Rank the 39 sessions by how many usable neurons (>= min rate) they have in each region.
 
     python rank_sessions.py                 # table sorted by min(VIS, MO, MB)
     python rank_sessions.py --show-keys     # also print the fields in a session dict

@@ -1,10 +1,10 @@
-"""Step 4 (Nov 22): PCA baseline + metric sanity checks.
+"""PCA baseline and metric sanity checks.
 
-    python run_pca_baseline.py data/processed/s11_VIS_50ms.npz
+    python run_pca_baseline.py data/processed/s09_VIS_50ms.npz
 
 Chooses the PCA dimension by 5-fold CV over train trials, then reports test bits/spike for:
     PCA (best d), PSTH reference, and a shuffled-latent control (should be <= ~0).
-B and C score their models the same way:  from hopscotch.metric import evaluate, cv_select
+Other models are scored the same way: from hopscotch.metric import evaluate, cv_select
 """
 import argparse
 import json
@@ -21,7 +21,7 @@ from hopscotch.models import PCAModel, PSTHModel
 
 ap = argparse.ArgumentParser()
 ap.add_argument("dataset")
-ap.add_argument("--dims", default="1,2,3,4,6,8,12,16")
+ap.add_argument("--dims", default="1,2,4,8,12,16,24,32,48,64")
 ap.add_argument("--alpha", type=float, default=1e-3)
 ap.add_argument("--out-dir", default="results")
 args = ap.parse_args()

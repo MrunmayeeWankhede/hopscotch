@@ -1,4 +1,4 @@
-"""RQ3a: do the latents predict the upcoming choice before movement starts?
+"""RQ3: do the latents predict the upcoming choice before movement starts?
 
     python run_choice_decoding.py data/processed/s09_VIS_50ms.npz --model pca --param 8
 

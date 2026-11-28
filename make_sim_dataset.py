@@ -1,6 +1,8 @@
-"""Simulated datasets in the SAME file format as the real one, with the true parameters saved.
-Give these to B and C on day 1 so they can code against the real interface, and use them later
-to check that the co-smoothing metric picks the generating model.
+"""Simulated datasets in the same file format as the real one, with the true parameters saved.
+Used to test model fitting (parameter recovery) and to check that the co-smoothing metric
+identifies the model that generated the data:
+  sim_hmm.npz  Poisson HMM (discrete states)
+  sim_lds.npz  linear dynamical system with Poisson observations (continuous dynamics)
 
     python make_sim_dataset.py            # writes data/sim/sim_hmm.npz and data/sim/sim_lds.npz
 

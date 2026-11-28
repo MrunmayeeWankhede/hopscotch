@@ -1,7 +1,7 @@
 """Loading the raw Steinmetz et al. (2019) data in the Neuromatch Academy (NMA) .npz format.
 
 Each of the three files holds an array of dicts, one per session (39 in total).
-Fields used here (check them yourself after download with `python rank_sessions.py --show-keys`):
+Fields used here (list them with `python rank_sessions.py --show-keys`):
     spks            neurons x trials x 250 bins of 10 ms (spike counts)
     brain_area      area label per neuron, e.g. 'VISp', 'MOs', 'SCm'
     contrast_left, contrast_right   0, 0.25, 0.5 or 1 per trial

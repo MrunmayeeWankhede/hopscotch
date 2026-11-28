@@ -1,4 +1,4 @@
-"""Step 1: download the three Steinmetz .npz files (~250 MB total) into data/raw/."""
+"""Download the three Steinmetz .npz files (~250 MB total) into data/raw/."""
 import argparse
 
 from hopscotch.steinmetz import download
