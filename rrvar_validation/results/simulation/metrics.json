@@ -1,0 +1,30 @@
+{
+  "data": "synthetic continuous VAR(2); not real neural recordings",
+  "seed": 712,
+  "trials": 160,
+  "test_trials": 32,
+  "neurons": 20,
+  "true_rank": 3,
+  "true_lag": 2,
+  "selected_rank": 3,
+  "selected_lag": 2,
+  "true_spectral_radius": 0.8178522232624228,
+  "selected_spectral_radius": 0.8226488547280167,
+  "known_order_fit_spectral_radius": 0.8226488547280167,
+  "output_subspace_angles_deg": [
+    2.354209875622966,
+    1.0681758106366825,
+    1.0283926548714717
+  ],
+  "input_subspace_angles_deg": [
+    3.9956827238531645,
+    3.6223828115880536,
+    2.577147130478267
+  ],
+  "known_order_relative_coefficient_error": 0.06669155751366154,
+  "test_mse": 0.06220588221660041,
+  "persistence_mse": 0.12556635674478595,
+  "mean_mse": 0.08367124051092555,
+  "oracle_mse": 0.062172544561123005,
+  "selected_stable": true
+}
