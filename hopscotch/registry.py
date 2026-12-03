@@ -11,20 +11,22 @@ from functools import partial
 
 from hopscotch.models import PCAModel
 from hopscotch.rrvar import RRVAR
+from hopscotch.hmm import PoissonHMM
 
 MODELS = {
     "pca": (PCAModel, [1, 2, 4, 8, 12, 16, 24, 32, 48, 64]),
 }
 
-# Poisson hidden Markov model (discrete states). Uncomment once hopscotch/hmm.py is in place.
-# from hopscotch.hmm import PoissonHMM
-# MODELS["hmm"] = (PoissonHMM, [2, 3, 4, 6, 8, 10])
+# Poisson hidden Markov model (discrete states).
+HMM_STATES = [2, 3, 4, 6, 8, 10, 12, 16, 20, 24]
+MODELS["hmm"] = (PoissonHMM, HMM_STATES)
 
 # Reduced-rank vector autoregression (continuous dynamics).
 RRVAR_RANKS = [1, 2, 4, 8, 12, 16, 24, 32, 48, 64]
 MODELS["rrvar"] = (RRVAR, RRVAR_RANKS)
 for lag in (1, 2, 3):
     MODELS[f"rrvar_p{lag}"] = (partial(RRVAR, lag=lag), RRVAR_RANKS)
+
 
 
 def get(name):
